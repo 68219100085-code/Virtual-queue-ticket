@@ -6,7 +6,7 @@ st.set_page_config(
     page_icon="💳"
 )
 
-#กำหนดราคาตั๋ว
+#กำหนดราคาบัตร
 prices = {
     "Lopburi":30,
     "Saraburi":40,
@@ -19,7 +19,7 @@ st.write("บัตรคิวออนไลน์")
 
 st.divider()
 
-#แสดงประเภทตั๋ว
+#แสดงประเภทบัตร
 st.subheader("ประเภทบัตร")
 col1, col2, col3 = st.columns(3)
 with col1:
@@ -40,7 +40,7 @@ st.divider()
 st.subheader("แบบฟอร์มสั่งซื้อ")
 name = st.text_input("ชื่อผู้ซื้อ")
 credit = st.selectbox(
-    "เลือกประเภทตั๋ว",
+    "เลือกประเภทบัตร",
     ["Lopburi","Saraburi","Singburi"]
 )
 quantity = st.number_input(
