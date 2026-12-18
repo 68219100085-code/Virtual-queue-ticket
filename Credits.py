@@ -20,7 +20,7 @@ st.write("บัตรคิวออนไลน์")
 st.divider()
 
 #แสดงประเภทบัตร
-st.subheader("ประเภทบัตร")
+st.subheader("ประเภทบัตรรถโดยสาร")
 col1, col2, col3 = st.columns(3)
 with col1:
   st.info("Lopburi")
