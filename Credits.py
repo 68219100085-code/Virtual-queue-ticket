@@ -40,7 +40,7 @@ st.divider()
 st.subheader("แบบฟอร์มสั่งซื้อ")
 name = st.text_input("ชื่อผู้ซื้อ")
 credit = st.selectbox(
-    "เลือกประเภทบัตร",
+    "เลือกจังหวัด",
     ["Lopburi","Saraburi","Singburi"]
 )
 quantity = st.number_input(
@@ -63,7 +63,7 @@ if st.button("ยืนยันการสั่งซื้อ"):
   if name == " ":
     st.error("กรุณากรอกชื่อผู้ซื้อ")
   else:
-    st.success("สั่งซื้อตั๋วเรียบร้อยแล้ว!")
+    st.success("สั่งซื้อบัตรเรียบร้อยแล้ว!")
 
     st.subheader("สรุปคำสั่งซื้อ")
 
