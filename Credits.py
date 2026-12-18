@@ -8,9 +8,9 @@ st.set_page_config(
 
 #กำหนดราคาตั๋ว
 prices = {
-    "Standard":100,
-    "VIP":250,
-    "Premium":400
+    "Lopburi":30,
+    "Saraburi":40,
+    "Singburi":50
 }
 
 #แสดงหัวข้อเว็บไซต์
@@ -39,7 +39,7 @@ st.divider()
 #แบบฟอร์มสั่งซื้อ
 st.subheader("แบบฟอร์มสั่งซื้อ")
 name = st.text_input("ชื่อผู้ซื้อ")
-ticket = st.selectbox(
+credit = st.selectbox(
     "เลือกประเภทตั๋ว",
     ["Lopburi","Saraburi","Singburi"]
 )
@@ -51,7 +51,7 @@ quantity = st.number_input(
 )
 
 #คำนวณราคาตั๋ว
-price = prices[ticket]
+price = prices[credit]
 total = price * quantity
 
 st.write("ราคาต่อบัตร: ",price,"บาท")
@@ -68,7 +68,7 @@ if st.button("ยืนยันการสั่งซื้อ"):
     st.subheader("สรุปคำสั่งซื้อ")
 
     st.write("ชื่อผู้ซื้อ:",name)
-    st.write("ประเภทบัตร:",ticket)
+    st.write("ประเภทบัตร:",credit)
     st.write("จำนวน:",quantity,"ใบ")
     st.write("ราคาต่อตั๋ว:",price,"บาท")
 
